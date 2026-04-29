@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.parent{
+    height: 150vh;
+    width: 100%;
+    background-image: url(../src/assets/bg_f1_homepage.svg);
+    background-size: contain;
+    background-position: initial;
+}
+
+.chat-scroll::-webkit-scrollbar {
+  display: none;
+}
